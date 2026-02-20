@@ -1,0 +1,208 @@
+/* Main background */
+.root {
+    -fx-background-color: #1e1e2e;
+    -fx-font-family: "Segoe UI";
+}
+
+/* Top summary bar labels */
+.label {
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+}
+
+/* Table */
+.table-view {
+    -fx-background-color: #2a2a3e;
+    -fx-border-color: #3a3a5e;
+}
+
+.table-view .column-header {
+    -fx-background-color: #3a3a5e;
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.table-row-cell {
+    -fx-background-color: #2a2a3e;
+    -fx-text-fill: white;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #252535;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #5a5aee;
+}
+
+.table-row-cell .text {
+    -fx-fill: white;
+}
+
+.table-cell {
+    -fx-text-fill: white;
+}
+
+.table-view > .virtual-flow > .clipped-container > .sheet > .table-row-cell {
+    -fx-background-color: #2a2a3e;
+}
+
+.table-view > .virtual-flow > .clipped-container > .sheet > .table-row-cell:empty {
+    -fx-background-color: #2a2a3e;
+}
+
+.table-view .corner {
+    -fx-background-color: #2a2a3e;
+}
+
+/* Bottom form */
+.bottom-form {
+    -fx-background-color: #2a2a3e;
+    -fx-padding: 15;
+    -fx-spacing: 10;
+}
+
+/* Text fields */
+.text-field {
+    -fx-background-color: #3a3a5e;
+    -fx-text-fill: white;
+    -fx-prompt-text-fill: #888888;
+    -fx-border-color: #5a5aee;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-padding: 8;
+}
+
+/* Add button */
+.add-button {
+    -fx-background-color: #5a5aee;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-padding: 8 20 8 20;
+    -fx-cursor: hand;
+}
+
+.add-button:hover {
+    -fx-background-color: #7a7aff;
+}
+
+/* Delete button */
+.delete-button {
+    -fx-background-color: #e74c3c;
+    -fx-text-fill: white;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+}
+
+.delete-button:hover {
+    -fx-background-color: #ff6b6b;
+}
+
+.choice-box {
+    -fx-background-color: #3a3a5e;
+    -fx-border-color: #5a5aee;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+}
+
+.choice-box .label {
+    -fx-text-fill: white;
+}
+
+.combo-box {
+    -fx-background-color: #3a3a5e;
+    -fx-border-color: #5a5aee;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+}
+
+.combo-box .list-cell {
+    -fx-text-fill: white;
+    -fx-background-color: #3a3a5e;
+}
+
+.choice-box .context-menu {
+    -fx-background-color: #3a3a5e;
+}
+
+.choice-box .menu-item {
+    -fx-background-color: #3a3a5e;
+}
+
+.choice-box .menu-item .label {
+    -fx-text-fill: white;
+}
+
+.choice-box .menu-item:focused {
+    -fx-background-color: #5a5aee;
+}
+
+.combo-box-popup .list-view .list-cell:hover {
+    -fx-background-color: #5a5aee;
+    -fx-text-fill: white;
+}
+
+.combo-box-popup .list-view {
+    -fx-background-color: #3a3a5e;
+}
+
+.combo-box .arrow {
+    -fx-background-color: white;
+}
+
+.combo-box-base .arrow-button {
+    -fx-background-color: #3a3a5e;
+}
+
+.table-view .virtual-flow .scroll-bar {
+    -fx-background-color: #2a2a3e;
+}
+
+.table-view .scroll-bar:vertical .track,
+.table-view .scroll-bar:horizontal .track {
+    -fx-background-color: #2a2a3e;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #5a5aee;
+}
+
+.table-row-cell:selected .text {
+    -fx-fill: white;
+}
+
+.table-row-cell:focused {
+    -fx-background-color: #5a5aee;
+}
+
+/* Pie chart */
+.chart {
+    -fx-background-color: #2a2a3e;
+    -fx-legend-side: bottom;
+}
+
+.chart-title {
+    -fx-text-fill: white;
+}
+
+.chart-legend {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+}
+
+.chart-legend-item {
+    -fx-text-fill: white;
+}
+
+.chart-pie-label {
+    -fx-fill: white;
+}
+
+.table-view .placeholder {
+    -fx-background-color: #2a2a3e;
+}
+
